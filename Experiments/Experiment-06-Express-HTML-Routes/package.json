@@ -1,0 +1,14 @@
+{
+  "name": "experiment-06-express-html-routes",
+  "version": "1.0.0",
+  "description": "Experiment 6: Express server serving separate HTML pages using the fs module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "license": "MIT"
+}
