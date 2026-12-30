@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration | FSD Assignment 01</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="card">
+      <header class="card-header">
+        <span class="eyebrow">FSD Semester III &bull; Assignment 01</span>
+        <h1>Student Registration Form</h1>
+        <p class="subtitle">Register a student record into MongoDB using Express.js and Mongoose.</p>
+      </header>
+
+      <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+
+      <form id="registration-form" action="/add-student" method="POST" novalidate>
+        <div class="form-group">
+          <label for="name">Student Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="e.g. Aarav Sharma"
+            autocomplete="name"
+            minlength="2"
+            maxlength="100"
+            required
+          >
+          <small class="field-error" id="error-name"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="e.g. aarav@example.com"
+            autocomplete="email"
+            required
+          >
+          <small class="field-error" id="error-email"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="rollno">Roll Number</label>
+          <input
+            type="number"
+            id="rollno"
+            name="rollno"
+            placeholder="e.g. 101"
+            min="1"
+            step="1"
+            required
+          >
+          <small class="field-error" id="error-rollno"></small>
+        </div>
+
+        <button type="submit" id="submit-btn" class="btn btn-primary">Save Student</button>
+      </form>
+
+      <section class="recent-section" aria-labelledby="recent-heading">
+        <div class="recent-header">
+          <h2 id="recent-heading">Recently Registered</h2>
+          <span id="student-count" class="count-pill">0 students</span>
+        </div>
+        <ul id="student-list" class="student-list">
+          <li class="empty-state">No students registered yet.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
