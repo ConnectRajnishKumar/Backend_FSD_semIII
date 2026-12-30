@@ -1,0 +1,11 @@
+{
+  "name": "experiment-05-http-routing",
+  "version": "1.0.0",
+  "description": "Experiment 5: GET, POST, PUT, and DELETE HTTP routing using Node.js core http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
