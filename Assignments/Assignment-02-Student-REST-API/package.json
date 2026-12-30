@@ -1,0 +1,25 @@
+{
+  "name": "student-rest-api",
+  "version": "1.0.0",
+  "description": "Assignment 02 - RESTful CRUD API for Student Records using Express.js, MongoDB and Mongoose",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/studentApi.test.js"
+  },
+  "keywords": [
+    "rest-api",
+    "express",
+    "mongodb",
+    "mongoose",
+    "crud",
+    "fsd"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
