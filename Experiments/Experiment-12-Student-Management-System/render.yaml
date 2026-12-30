@@ -1,0 +1,30 @@
+# Render Blueprint for Experiment 12: Student Management System
+# Set MONGODB_URI and CLIENT_ORIGIN in the Render Dashboard after importing.
+services:
+  - type: web
+    name: fsd-sms-backend
+    runtime: docker
+    rootDir: Experiments/Experiment-12-Student-Management-System/backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
+
+  - type: web
+    name: fsd-sms-frontend
+    runtime: static
+    rootDir: Experiments/Experiment-12-Student-Management-System/frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        sync: false
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
