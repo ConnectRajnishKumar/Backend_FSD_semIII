@@ -1,0 +1,2 @@
+Welcome to Experiment 02: Node.js File System (fs) Module!
+This sample file serves as a reference input for reading and demonstrating file operations.
