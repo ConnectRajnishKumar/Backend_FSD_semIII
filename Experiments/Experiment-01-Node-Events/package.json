@@ -1,0 +1,14 @@
+{
+  "name": "experiment-01-node-events",
+  "version": "1.0.0",
+  "description": "Experiment 1: Custom EventEmitter, DOM-like event simulation, and Event Loop visualization in Node.js",
+  "main": "custom-event-emitter.js",
+  "scripts": {
+    "start": "node custom-event-emitter.js",
+    "greet": "node custom-event-emitter.js",
+    "dom": "node dom-event-simulation.js",
+    "loop": "node event-loop-visualization.js",
+    "all": "node custom-event-emitter.js && node dom-event-simulation.js && node event-loop-visualization.js"
+  },
+  "license": "MIT"
+}
