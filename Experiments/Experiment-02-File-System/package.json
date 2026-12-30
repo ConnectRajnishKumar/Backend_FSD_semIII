@@ -1,0 +1,12 @@
+{
+  "name": "experiment-02-file-system",
+  "version": "1.0.0",
+  "description": "Experiment 2: CRUD operations on files using the Node.js fs module (sync and async)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "sync": "node sync-operations.js",
+    "async": "node async-operations.js"
+  },
+  "license": "MIT"
+}
