@@ -1,0 +1,22 @@
+{
+  "name": "fsd-sem3-assignments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Semester III Full Stack Development (MERN Stack) Assignments Workspace",
+  "scripts": {
+    "start:a1": "npm --prefix Assignment-01-Student-Registration start",
+    "test:a1": "npm --prefix Assignment-01-Student-Registration test",
+    "start:a2": "npm --prefix Assignment-02-Student-REST-API start",
+    "test:a2": "npm --prefix Assignment-02-Student-REST-API test",
+    "start:a3": "npm --prefix Assignment-03-GraphQL-API start",
+    "test:a3": "npm --prefix Assignment-03-GraphQL-API test",
+    "start:a4:backend": "npm --prefix Assignment-04-FSD-Notes-Portal/backend start",
+    "start:a4:frontend": "npm --prefix Assignment-04-FSD-Notes-Portal/frontend run dev",
+    "build:a4:frontend": "npm --prefix Assignment-04-FSD-Notes-Portal/frontend run build",
+    "test:a4:backend": "npm --prefix Assignment-04-FSD-Notes-Portal/backend test",
+    "start:a5:backend": "npm --prefix Assignment-05-Final-MERN-Project/backend start",
+    "start:a5:frontend": "npm --prefix Assignment-05-Final-MERN-Project/frontend run dev",
+    "build:a5:frontend": "npm --prefix Assignment-05-Final-MERN-Project/frontend run build",
+    "test:a5:backend": "npm --prefix Assignment-05-Final-MERN-Project/backend test"
+  }
+}
