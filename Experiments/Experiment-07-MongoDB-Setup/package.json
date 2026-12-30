@@ -1,0 +1,14 @@
+{
+  "name": "experiment-07-mongodb-setup",
+  "version": "1.0.0",
+  "description": "Experiment 7: Connect to MongoDB, create studentDB database and students collection",
+  "main": "database-setup.js",
+  "scripts": {
+    "start": "node database-setup.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.0",
+    "mongodb": "^6.18.0"
+  },
+  "license": "MIT"
+}
