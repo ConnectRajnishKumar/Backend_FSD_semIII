@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Experiment 06</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <strong>FSD Workshop-I</strong>
+      <div>
+        <a href="/">Home</a>
+        <a href="/about" class="active">About</a>
+        <a href="/contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="card">
+      <span class="badge">About Route</span>
+      <h1>About This Experiment</h1>
+      <p>
+        Each route in this Express application calls a reusable helper that reads the
+        corresponding HTML file asynchronously via <code>fs/promises</code> and sends it
+        with the <code>text/html</code> content type.
+      </p>
+      <ul>
+        <li><code>GET /</code> → <code>public/index.html</code></li>
+        <li><code>GET /about</code> → <code>public/about.html</code></li>
+        <li><code>GET /contact</code> → <code>public/contact.html</code></li>
+      </ul>
+    </section>
+  </main>
+  <footer>B.Tech Semester III — FSD Workshop-I (25VA351)</footer>
+</body>
+</html>
