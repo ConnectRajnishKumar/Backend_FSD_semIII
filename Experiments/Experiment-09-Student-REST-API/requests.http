@@ -1,0 +1,32 @@
+### Health Check
+GET http://localhost:3009/health
+
+### Add a Student
+POST http://localhost:3009/students
+Content-Type: application/json
+
+{
+  "name": "Rajnish Kumar",
+  "age": 21,
+  "email": "rajnish.api@example.edu",
+  "course": "B.Tech CSE",
+  "rollNumber": "CSE-2026-001"
+}
+
+### Get All Students
+GET http://localhost:3009/students
+
+### Filter Students (age >= 20)
+GET http://localhost:3009/students?minAge=20
+
+### Update a Student (replace ID with real _id)
+PUT http://localhost:3009/students/64a1b2c3d4e5f67890123456
+Content-Type: application/json
+
+{
+  "age": 22,
+  "course": "B.Tech AI & ML"
+}
+
+### Delete a Student (replace ID with real _id)
+DELETE http://localhost:3009/students/64a1b2c3d4e5f67890123456
