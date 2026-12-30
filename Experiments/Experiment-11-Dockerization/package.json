@@ -1,0 +1,16 @@
+{
+  "name": "experiment-11-dockerization",
+  "version": "1.0.0",
+  "description": "Experiment 11: Dockerized Node.js + Express + MongoDB application",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.0"
+  },
+  "license": "MIT"
+}
