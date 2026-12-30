@@ -1,0 +1,34 @@
+services:
+  mongo:
+    image: mongo:8
+    container_name: exp11-mongo
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_DATABASE: studentDB_docker
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: exp11-api
+    restart: unless-stopped
+    ports:
+      - "3011:3011"
+    environment:
+      NODE_ENV: production
+      PORT: 3011
+      MONGODB_URI: mongodb://mongo:27017/studentDB_docker
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo_data:
